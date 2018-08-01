@@ -12,3 +12,6 @@
 
 - sanitizing url request path. which containing . / .. elements or repeated slashes (///)
 to a equivalent url.
+
+
+* function and method can be the same name??
