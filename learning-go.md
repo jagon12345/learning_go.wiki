@@ -1,3 +1,18 @@
 - You can only declare a method with a receiver whose type is defined in the same package as the method. You cannot declare a method with a receiver whose type is defined in another package (which includes the built-in types such as int).
 
 - about "." get_attribute syntax.it reads either a package's func or it is a receiver using followed command.
+
+- nested struct :smile: 
+	testStruct := complexData{
+		N: 23,
+		S: "string data",
+		M: map[string]int{"one": 1, "two": 2, "three": 3},
+		P: []byte("abc"),
+		C: &complexData{
+			N: 256,
+			S: "Recursive structs? Piece of cake!",
+			M: map[string]int{"01": 1, "10": 2, "11": 3},
+		},
+	}
+
+- 
