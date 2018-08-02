@@ -15,4 +15,6 @@
 		},
 	}
 
+-  Maps are not thread-safe and thus if a map is used in different goroutines, a mutex should always control access to a map. In the given code, the map is updated before the goroutine starts, so mutexes were not necessary
+
 - 
