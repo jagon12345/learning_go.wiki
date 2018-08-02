@@ -19,4 +19,4 @@
 
 - if maps are nil, it cannot be assigned.
 
-- 
+- Since methods often need to modify their receiver, pointer receivers are more common than value receivers.
