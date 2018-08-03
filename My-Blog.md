@@ -7,7 +7,7 @@ make
 su
 make install
 adduser postgres
-mkdir /usr/local/pgsql/data
+mkdir -p /usr/local/pgsql/data
 chown postgres /usr/local/pgsql/data
 su - postgres
 /usr/local/pgsql/bin/initdb -D /usr/local/pgsql/data
@@ -22,7 +22,7 @@ postgres-server
 postgres-devel
 
 after we installed "postgres-server", we will have user postgres.
-- mkdir /usr/local/pgsql/data
+- mkdir -p /usr/local/pgsql/data
 - login postgres and do those commands we mentioned above.
 from "su - postgres" to start.
 
