@@ -3,11 +3,11 @@ I am using this as my blog.
 
 - steps to install postgresql on linux.
 ./configure
-make
-su
-make install
-adduser postgres
-mkdir -p /usr/local/pgsql/data
+ make 
+ su 
+ make install
+ adduser postgres
+ mkdir -p /usr/local/pgsql/data
 chown postgres /usr/local/pgsql/data
 su - postgres
 /usr/local/pgsql/bin/initdb -D /usr/local/pgsql/data
