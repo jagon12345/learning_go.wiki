@@ -15,3 +15,17 @@ su - postgres
 /usr/local/pgsql/bin/createdb test
 /usr/local/pgsql/bin/psql test
 
+- be sure you have the postgres command.
+if you try install from repos. those are needed.
+postgres
+postgres-server
+postgres-devel
+
+after we installed "postgres-server", we will have user postgres.
+- mkdir /usr/local/pgsql/data
+- login postgres and do those commands we mentioned above.
+from "su - postgres" to start.
+
+
+
+
